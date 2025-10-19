@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#0ea5e9" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0ea5e9" media="(prefers-color-scheme: dark)" />
+  <title>Проект — Шаблонный сайт</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/css/styles.css" as="style" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>try{var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t)}}catch(e){}</script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <img src="assets/img/logo.svg" width="28" height="28" alt="Логотип" />
+        <span class="brand-name">Проект</span>
+      </a>
+      <nav class="nav" aria-label="Главная навигация">
+        <button class="icon-button" id="themeToggle" aria-label="Переключить тему" title="Переключить тему">🌙</button>
+        <button class="burger" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#features">Особенности</a></li>
+          <li><a href="#about">О проекте</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="section hero">
+      <div class="container">
+        <h1>Шаблон для вашего проекта</h1>
+        <p class="lead">Быстрый старт: современная верстка, темная тема, адаптивность и чистый код.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#features">Начать</a>
+          <a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Особенности</h2>
+        <div class="grid features-grid">
+          <article class="card">
+            <h3>Адаптивная сетка</h3>
+            <p>Гибкая сетка и компоненты, готовые к мобильным устройствам.</p>
+          </article>
+          <article class="card">
+            <h3>Темная тема</h3>
+            <p>Переключатель темы с запоминанием выбора пользователя.</p>
+          </article>
+          <article class="card">
+            <h3>Чистый CSS</h3>
+            <p>Без зависимостей, только современный CSS-подходы.</p>
+          </article>
+          <article class="card">
+            <h3>Доступность</h3>
+            <p>Фокус-стили, ARIA-атрибуты, контрасты, сокращение анимаций.</p>
+          </article>
+          <article class="card">
+            <h3>Быстрый старт</h3>
+            <p>Простая структура и понятные классы для кастомизации.</p>
+          </article>
+          <article class="card">
+            <h3>Легкая сборка</h3>
+            <p>Статические файлы — разворачивается на любом хостинге.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section surface">
+      <div class="container">
+        <h2>О проекте</h2>
+        <p>Этот шаблон поможет быстро запустить сайт проекта. Замените текст и стили под свои нужды.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Контакты</h2>
+        <form id="contactForm" class="contact-form" action="#" method="post" novalidate>
+          <div class="form-row">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" placeholder="Иван Иванов" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4" placeholder="Ваше сообщение..."></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Отправить</button>
+            <a class="btn btn-outline" href="mailto:hello@example.com">Написать на почту</a>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Проект. Все права защищены.</p>
+    </div>
+  </footer>
+  <noscript><div class="noscript container">Для корректной работы некоторых функций включите JavaScript.</div></noscript>
+</body>
+</html>
